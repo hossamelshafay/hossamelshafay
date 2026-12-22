@@ -1,17 +1,27 @@
-<a name="profile"></a>
-
-<a href="#profile"><img src="assets/identity.svg" alt="Hossam Elshafay | Flutter Developer" width="100%"></a>
-
 <p align="center">
-  <a href="https://drive.google.com/file/d/1yL0i1VleqpUZ8WsJXaqfT79NoKgvrZd4/view"><img src="assets/badges/resume.svg" alt="Résumé"></a>
-  <a href="https://www.linkedin.com/in/hossam-elshafay-067595368"><img src="assets/badges/linkedin.svg" alt="LinkedIn"></a>
-  <a href="mailto:hossamelshafay@hotmail.com"><img src="assets/badges/email.svg" alt="Email"></a>
-  <a href="https://www.instagram.com/li.l5"><img src="assets/badges/instagram.svg" alt="Instagram"></a>
+  <a name="profile" href="#profile">
+    <picture>
+      <source media="(max-width: 680px)" srcset="assets/identity-mobile.svg">
+      <img src="assets/identity.svg" width="100%" alt="Hossam Elshafay | Flutter Developer. Mobile and web apps, backend APIs and AI integration. Open to collaboration.">
+    </picture>
+  </a>
 </p>
 
-<a name="overview"></a>
+<p align="center">
+  <a href="https://drive.google.com/file/d/1yL0i1VleqpUZ8WsJXaqfT79NoKgvrZd4/view"><picture><source media="(max-width: 510px)" srcset="assets/badges/resume-mobile.svg"><img src="assets/badges/resume.svg" alt="Résumé"></picture></a>
+  <a href="https://www.linkedin.com/in/hossam-elshafay-067595368"><picture><source media="(max-width: 510px)" srcset="assets/badges/linkedin-mobile.svg"><img src="assets/badges/linkedin.svg" alt="LinkedIn"></picture></a>
+  <a href="mailto:hossamelshafay@hotmail.com"><picture><source media="(max-width: 510px)" srcset="assets/badges/email-mobile.svg"><img src="assets/badges/email.svg" alt="Email"></picture></a>
+  <a href="https://www.instagram.com/li.l5"><picture><source media="(max-width: 510px)" srcset="assets/badges/instagram-mobile.svg"><img src="assets/badges/instagram.svg" alt="Instagram"></picture></a>
+</p>
 
-<a href="#overview"><img src="assets/overview.svg" alt="Two years of experience, five featured projects, Android, iOS and Web" width="100%"></a>
+<p align="center">
+  <a name="overview" href="#overview">
+    <picture>
+      <source media="(max-width: 680px)" srcset="assets/overview-mobile.svg">
+      <img src="assets/overview.svg" alt="Two years of experience, five featured projects, Android, iOS and Web" width="100%">
+    </picture>
+  </a>
+</p>
 
 ## About me
 
@@ -124,15 +134,3 @@ My current focus is improving application performance, adaptive interfaces and r
 <p align="center">
   <a href="#github-activity"><img src="https://streak-stats.demolab.com?user=hossamelshafay&amp;background=0B1425&amp;ring=60A5FA&amp;fire=60A5FA&amp;currStreakLabel=82B5FF&amp;sideLabels=E5EDF9&amp;dates=A7B9D2&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;hide_border=true" alt="GitHub contribution streak" width="68%"></a>
 </p>
-
-### Contributions
-
-<a href="#contributions">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg">
-    <img src="assets/snake-dark.svg" width="100%" alt="Animated snake eating my public GitHub contributions">
-  </picture>
-</a>
-
-<sub>Contribution animation refreshed daily by GitHub Actions.</sub>
