@@ -1,4 +1,4 @@
-<img src="assets/identity.svg" width="100%" alt="Hossam Elshafay | Flutter Developer | Open to collaboration">
+<img src="assets/identity.svg" width="100%" alt="Hossam Elshafay | Flutter Developer">
 
 <p align="center">
   <a href="https://drive.google.com/file/d/1yL0i1VleqpUZ8WsJXaqfT79NoKgvrZd4/view?usp=sharing"><strong>Résumé</strong></a> &nbsp; · &nbsp;
@@ -7,25 +7,29 @@
   <a href="https://www.instagram.com/li.l5"><strong>Instagram</strong></a>
 </p>
 
-<img src="assets/overview.svg" width="100%" alt="2 years of experience · 5 Flutter projects · Former trainee at INFOSAS">
+<img src="assets/overview.svg" width="100%" alt="Two years of experience, five Flutter projects, mobile and AI focus">
 
-## About me
+<img src="assets/about.svg" width="100%" alt="About me">
 
-I’m Hossam, a Computer Science student at New Mansoura University. I’ve spent the past two years building mobile apps with Flutter and Dart, including a period as a Flutter Developer Trainee at INFOSAS.
+I'm a Computer Science student at **New Mansoura University** and a Flutter developer with **two years of experience** building mobile applications. I previously trained as a Flutter Developer at INFOSAS.
 
-I like working on both sides of a screen. I care about how a button responds to a tap, and I want to know what happens to the request if the connection drops halfway through.
+My interests sit at the intersection of mobile engineering, thoughtful interface design and intelligent software. I enjoy turning ideas into usable applications, from the first screen and navigation flow to state management, data persistence and backend integration.
 
-Right now, I’m learning more about Flutter performance and backend integration. I’m also exploring how to give users more control over AI-generated results, especially when they need to review or correct them.
+I work with Flutter and Dart to build structured, maintainable applications, with particular attention to responsive layouts, predictable application state and clear user feedback. I also enjoy integrating AI capabilities into mobile products where they solve a practical problem rather than simply adding another feature.
 
-## How I build apps
+I'm currently developing my skills in advanced Flutter architecture, application performance, secure API integration and AI-powered mobile experiences. My goal is to grow as a mobile engineer who can understand the full product, not just the interface.
 
-- **Interface design.** I start with the main action on each screen, then design the loading, empty and error states around it.
+<img src="assets/focus.svg" width="100%" alt="Flutter and Dart, APIs and backend, AI integration">
 
-- **App architecture.** I use BLoC or Cubit to manage state and keep business logic separate from Flutter widgets.
+<img src="assets/approach.svg" width="100%" alt="Engineering approach">
 
-- **Backend integration.** I connect apps to REST APIs and use local storage to keep frequently used data close at hand.
+- **Product thinking:** Understand the user journey before implementing screens and features.
+- **Maintainable architecture:** Separate presentation, business logic and data access using suitable architectural patterns.
+- **Reliable integration:** Handle API requests, loading states, failures and local persistence thoughtfully.
+- **Quality and performance:** Pay attention to responsiveness, reusable components and unnecessary work.
+- **Continuous learning:** Explore new tools, improve existing implementations and learn through practical projects.
 
-## Selected Flutter projects
+<img src="assets/projects.svg" width="100%" alt="Selected Flutter projects">
 
 1. **[EGY-realestate](https://github.com/hossamelshafay/EGY-realestate)** — Explore properties in Egypt from a mobile app.
 
@@ -37,7 +41,7 @@ Right now, I’m learning more about Flutter performance and backend integration
 
 5. **[UnderStore](https://github.com/hossamelshafay/UnderStore)** — Search products, manage a cart and pay for orders.
 
-## My toolkit
+<img src="assets/toolkit.svg" width="100%" alt="Technical toolkit">
 
 | Area | Technologies |
 | :--- | :--- |
@@ -48,19 +52,11 @@ Right now, I’m learning more about Flutter performance and backend integration
 | AI integration | Gemini · Seedream · Python |
 | Payments & tools | Stripe · Git · GitHub |
 
-<details>
-<summary><strong>GitHub activity</strong></summary>
+<img src="assets/activity.svg" width="100%" alt="GitHub activity">
 
-![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=hossamelshafay&bg_color=151517&color=ff7847&line=ff7847&point=fff5e9&hide_border=true)
-
-![Contribution streak](https://streak-stats.demolab.com?user=hossamelshafay&background=151517&ring=FF7847&fire=FF7847&currStreakLabel=FF7847&sideLabels=FFFFFF&dates=CCCCCC&currStreakNum=FFFFFF&sideNums=FFFFFF&hide_border=true)
-
-![Profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hossamelshafay&theme=github_dark)
-
-</details>
-
-## Let’s work together
-
-I’m open to Flutter collaborations, especially apps that combine mobile interfaces with AI. If you’re working on one, I’d love to hear what you’re building.
-
-**[hossamelshafay@hotmail.com](mailto:hossamelshafay@hotmail.com)**
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=hossamelshafay&amp;background=0B1425&amp;ring=60A5FA&amp;fire=60A5FA&amp;currStreakLabel=82B5FF&amp;sideLabels=E5EDF9&amp;dates=A7B9D2&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;hide_border=true" alt="GitHub contribution streak" width="70%">
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hossamelshafay&amp;theme=github_dark" alt="GitHub contribution summary" width="100%">
+</p>
