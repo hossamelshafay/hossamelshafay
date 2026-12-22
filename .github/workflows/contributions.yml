@@ -1,0 +1,47 @@
+name: Refresh contribution snake
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 2 * * *'
+  push:
+    paths:
+      - '.github/workflows/contributions.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Generate light and dark contribution animations
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-dark.svg?palette=github-dark&color_snake=#64b5ff&color_dots=#17263c,#23456c,#3269a8,#4e95df,#80c5ff
+            assets/snake-light.svg?palette=github-light&color_snake=#286fc7&color_dots=#e6eef9,#c3dbf6,#87b7ee,#427fcb,#215da7
+      - name: Publish updated contribution animations
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/snake-dark.svg assets/snake-light.svg
+          if git diff --cached --quiet; then
+            echo "Contribution animations are already up to date."
+            exit 0
+          fi
+          git commit -m "Refresh contribution snake"
+          git pull --rebase
+          git push
