@@ -1,62 +1,66 @@
-# Hi there 👋, I'm Hossam Elshafay
+<img src="assets/identity.svg" width="100%" alt="Hossam Elshafay | Flutter Developer | Open to collaboration">
 
-🎓 Computer Science Student  
-💻 Flutter Developer | Dart Enthusiast | Firebase | REST APIs  
+<p align="center">
+  <a href="https://drive.google.com/file/d/1yL0i1VleqpUZ8WsJXaqfT79NoKgvrZd4/view?usp=sharing"><strong>Résumé</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/hossam-elshafay-067595368"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:hossamelshafay@hotmail.com"><strong>Email</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.instagram.com/li.l5"><strong>Instagram</strong></a>
+</p>
 
----
+<img src="assets/overview.svg" width="100%" alt="2 years of experience · 5 Flutter projects · Former trainee at INFOSAS">
 
-## 👨‍💻 About Me
-- 🔭 Flutter Developer (1+ year experience)  
-- 🎓 Studying Computer Science at [New Mansoura University]  
-- 💼 Currently training as a Flutter Developer at INFOSAS  
-- 🌱 Learning advanced Flutter & backend integration  
-- 👯 Open to collaborating on Flutter and mobile app projects
-- 📄 [View My Resume](https://drive.google.com/file/d/1yL0i1VleqpUZ8WsJXaqfT79NoKgvrZd4/view?usp=sharing)
-- 📫 Reach me at: hossamelshafay@hotmail.com
+## About me
 
+I’m Hossam, a Computer Science student at New Mansoura University. I’ve spent the past two years building mobile apps with Flutter and Dart, including a period as a Flutter Developer Trainee at INFOSAS.
 
----
-## 🛠 Tech Stack
+I like working on both sides of a screen. I care about how a button responds to a tap, and I want to know what happens to the request if the connection drops halfway through.
 
-| | | |
-|---|---|---|
-| ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) | ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) |
-| ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) | ![REST API](https://img.shields.io/badge/REST_API-00CED1?style=for-the-badge&logo=rest&logoColor=white) | ![Bloc](https://img.shields.io/badge/Bloc-1389FD?style=for-the-badge&logo=flutter&logoColor=white) |
-| ![Cubit](https://img.shields.io/badge/Cubit-004488?style=for-the-badge&logo=flutter&logoColor=white) | ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-008080?style=for-the-badge&logo=arch-linux&logoColor=white) | ![MVVM](https://img.shields.io/badge/MVVM-4B0082?style=for-the-badge&logo=architecture&logoColor=white) |
-| ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) | ![Hive](https://img.shields.io/badge/Hive-8B4513?style=for-the-badge&logo=hive&logoColor=white) | ![Shared Preferences](https://img.shields.io/badge/Shared_Preferences-F5DE50?style=for-the-badge&logo=android&logoColor=black) |
-| ![HTTP](https://img.shields.io/badge/HTTP_Client-4682B4?style=for-the-badge&logo=http&logoColor=white) | ![Dio](https://img.shields.io/badge/Dio-DC143C?style=for-the-badge&logo=axios&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
-| ![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white) | ![Stripe](https://img.shields.io/badge/Stripe-5433FF?style=for-the-badge&logo=stripe&logoColor=white) |
+Right now, I’m learning more about Flutter performance and backend integration. I’m also exploring how to give users more control over AI-generated results, especially when they need to review or correct them.
 
----
+## How I build apps
 
-## 🚀 Projects
-- 💲 [Saveit](https://github.com/hossamelshafay/Saveit) –  Store salary , expenses and installments , SaveitChat Ai , Compare daily expenses
-- 🛍️ [UnderStore](https://github.com/hossamelshafay/UnderStore) – Login , Product listing, Search, Cart, Payment getaway, and Order placement  
-- 📝 [Notes]() – Create, edit, and search notes  
-  
----
+- **Interface design.** I start with the main action on each screen, then design the loading, empty and error states around it.
 
-## 👌 GitHub Overview
+- **App architecture.** I use BLoC or Cubit to manage state and keep business logic separate from Flutter widgets.
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=hossamelshafay&theme=tokyo-night)
+- **Backend integration.** I connect apps to REST APIs and use local storage to keep frequently used data close at hand.
 
-![GitHub Streak](https://streak-stats.demolab.com?user=hossamelshafay&theme=tokyonight)
+## Selected Flutter projects
 
-![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hossamelshafay&theme=tokyonight)
+1. **[EGY-realestate](https://github.com/hossamelshafay/EGY-realestate)** — Explore properties in Egypt from a mobile app.
 
+2. **[Roeya](https://github.com/hossamelshafay/Roeya)** — Preview a room in different interior design styles with AI.
 
+3. **[ConnectHub](https://github.com/hossamelshafay/ConnectHub)** — Turn a CV into a portfolio with AI-assisted data extraction.
 
----
+4. **[Saveit](https://github.com/hossamelshafay/Saveit)** — Track income, installments and daily spending in one place.
 
-## 🌐 Connect With Me
+5. **[UnderStore](https://github.com/hossamelshafay/UnderStore)** — Search products, manage a cart and pay for orders.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1c1c1c)](https://www.linkedin.com/in/hossam-elshafay-067595368)
+## My toolkit
 
-[![Instagram](https://img.shields.io/badge/Instagram-121212?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/li.l5)
+| Area | Technologies |
+| :--- | :--- |
+| Mobile & state | Flutter · Dart · BLoC · Cubit |
+| Architecture | Clean Architecture · MVVM |
+| Backend & APIs | Firebase · Supabase · Flask · REST APIs · Dio · http |
+| Local storage | SQLite · Hive · SharedPreferences |
+| AI integration | Gemini · Seedream · Python |
+| Payments & tools | Stripe · Git · GitHub |
 
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1c1c1c)](mailto:hossamelshafay@hotmail.com)
+<details>
+<summary><strong>GitHub activity</strong></summary>
 
+![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=hossamelshafay&bg_color=151517&color=ff7847&line=ff7847&point=fff5e9&hide_border=true)
 
+![Contribution streak](https://streak-stats.demolab.com?user=hossamelshafay&background=151517&ring=FF7847&fire=FF7847&currStreakLabel=FF7847&sideLabels=FFFFFF&dates=CCCCCC&currStreakNum=FFFFFF&sideNums=FFFFFF&hide_border=true)
 
+![Profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hossamelshafay&theme=github_dark)
 
- 
+</details>
+
+## Let’s work together
+
+I’m open to Flutter collaborations, especially apps that combine mobile interfaces with AI. If you’re working on one, I’d love to hear what you’re building.
+
+**[hossamelshafay@hotmail.com](mailto:hossamelshafay@hotmail.com)**
