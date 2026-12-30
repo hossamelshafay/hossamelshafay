@@ -63,14 +63,6 @@ My current focus is improving application performance, adaptive interfaces and r
 
 5. **[UnderStore](https://github.com/hossamelshafay/UnderStore)** — Responsive e-commerce storefront with product browsing and checkout.
 
-## Certifications
-
-- **Complete Flutter & Dart Development Course [Arabic]** — Udemy, 54 hours · [Certificate](https://drive.google.com/file/d/1NZ96MFVgFcNZASE_H0Dl4d1IHdng8UX2/view?usp=sharing)
-- **Mastering Flutter: Responsive & Adaptive UI Design [Arabic]** — Udemy, 14.5 hours · [Certificate](https://drive.google.com/file/d/1ljpjVFFlr93MJYCZ7kjpA-zbKx-Idi6r/view?usp=sharing)
-- **Flutter Development Track** — Google Developers (GDG-CIC), 2025
-- **Flutter Training** — Creativa Innovation Hub, 2025
-- **Cross-Platform Mobile Development (Flutter), 120 hours** — ITI Mansoura
-
 ## Tech stack
 
 <a href="#tech-stack"><img src="assets/toolkit.svg" alt="" width="100%"></a>
