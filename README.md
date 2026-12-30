@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://hossam-elshafay.vercel.app"><img src="https://img.shields.io/badge/Portfolio-hossam--elshafay.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://drive.google.com/file/d/1NhDYWiKXx-VyJ1EM9sz0qBA6Klm24U32/view?usp=sharing"><picture><source media="(max-width: 510px)" srcset="assets/badges/resume-mobile.svg"><img src="assets/badges/resume.svg" alt="Resume"></picture></a>
+  <a href="https://drive.google.com/file/d/1D1sTeMutK3pFcvqrNdktEEKt0UPszliG/view?usp=sharing"><picture><source media="(max-width: 510px)" srcset="assets/badges/resume-mobile.svg"><img src="assets/badges/resume.svg" alt="Resume"></picture></a>
   <a href="https://www.linkedin.com/in/hossam-elshafay-067595368"><picture><source media="(max-width: 510px)" srcset="assets/badges/linkedin-mobile.svg"><img src="assets/badges/linkedin.svg" alt="LinkedIn"></picture></a>
   <a href="mailto:hossamelshafay@hotmail.com"><picture><source media="(max-width: 510px)" srcset="assets/badges/email-mobile.svg"><img src="assets/badges/email.svg" alt="Email"></picture></a>
   <a href="https://www.instagram.com/li.l5"><picture><source media="(max-width: 510px)" srcset="assets/badges/instagram-mobile.svg"><img src="assets/badges/instagram.svg" alt="Instagram"></picture></a>
@@ -36,7 +36,7 @@ I enjoy building practical products with Flutter and Dart, especially applicatio
 
 My current focus is improving application performance, adaptive interfaces and reliable AI integration. I care about the details users notice: clear feedback, predictable navigation and interfaces that remain usable when a request fails.
 
-🌐 **Portfolio:** [hossam-elshafay.vercel.app](https://hossam-elshafay.vercel.app) &nbsp;·&nbsp; 📄 **CV:** [Hossam Elshafay — Mobile Developer](https://drive.google.com/file/d/1NhDYWiKXx-VyJ1EM9sz0qBA6Klm24U32/view?usp=sharing)
+🌐 **Portfolio:** [hossam-elshafay.vercel.app](https://hossam-elshafay.vercel.app) &nbsp;·&nbsp; 📄 **CV:** [Junior Mobile Development Hossam Elshafay](https://drive.google.com/file/d/1D1sTeMutK3pFcvqrNdktEEKt0UPszliG/view?usp=sharing)
 
 ## Engineering approach
 
